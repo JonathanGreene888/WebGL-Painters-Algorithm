@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Painter Algorithm Example</title>
+    <style>
+      body {
+        margin: 20px;
+        font-family: sans-serif;
+        background-color: #111;
+        color: white;
+      }
+
+      canvas {
+        display: block;
+        background: black;
+        margin-bottom: 10px;
+      }
+
+      .control-panel {
+        margin-top: 10px;
+      }
+    </style>
+
+    <script src="Common/initShaders.js"></script>
+    <script src="Common/MV.js"></script>
+  </head>
+  <body>
+    <h2>Painter Algorithm</h2>
+    <canvas id="gl-canvas" width="512" height="512">
+      Your browser does not support HTML5 canvas.
+    </canvas>
+
+    <div class="control-panel">
+      Draws overlapping rectangles from back to front so the nearest shape appears on top of the others.
+    </div>
+
+    <script type="module" src="painter-main.js" defer></script>
+  </body>
+</html>
